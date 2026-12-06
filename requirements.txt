@@ -1,0 +1,8 @@
+Flask
+Pillow
+lunar-python
+requests
+pytz
+beautifulsoup4
+qrcode
+zhdate

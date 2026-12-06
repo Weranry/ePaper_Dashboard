@@ -1,0 +1,161 @@
+{
+  "semesterStartDate": "2025-02-24",
+  "courses": [
+    {
+      "courseName": "现代仪器分析",
+      "teacher": "平贵臣",
+      "classroom": [
+        {
+          "week": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
+          "dayOfWeek": 2,
+          "lesson": 1,
+          "room": "博学楼401"
+        },
+        {
+          "week": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
+          "dayOfWeek": 4,
+          "lesson": 2,
+          "room": "博学楼507"
+        }
+      ]
+    },
+    {
+      "courseName": "结构化学",
+      "teacher": "高学艺",
+      "classroom": [
+        {
+          "week": [1, 3, 5, 7, 9, 11, 13, 15],
+          "dayOfWeek": 3,
+          "lesson": 1,
+          "room": "博学楼405"
+        },
+        {
+          "week": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
+          "dayOfWeek": 1,
+          "lesson": 2,
+          "room": "博学楼405"
+        }
+      ]
+    },
+    {
+      "courseName": "天然产物化学",
+      "teacher": "张玉辉",
+      "classroom": [
+        {
+          "week": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+          "dayOfWeek": 4,
+          "lesson": 1,
+          "room": "博学楼605"
+        },
+        {
+          "week": [2, 4, 6, 8, 10, 12, 14],
+          "dayOfWeek": 1,
+          "lesson": 3,
+          "room": "博学楼605"
+        }
+      ]
+    },
+    {
+      "courseName": "化工制图",
+      "teacher": "安瑞鑫",
+      "classroom": [
+        {
+          "week": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
+          "dayOfWeek": 5,
+          "lesson": 1,
+          "room": "博学楼109"
+        },
+        {
+          "week": [2, 4, 6, 8, 10, 12, 14, 16],
+          "dayOfWeek": 2,
+          "lesson": 2,
+          "room": "博学楼109"
+        }
+      ]
+    },
+    {
+      "courseName": "食品质量与安全管理学",
+      "teacher": "额尔敦巴雅尔",
+      "classroom": [
+        {
+          "week": [9, 10, 11, 12, 13, 14, 15, 16],
+          "dayOfWeek": 3,
+          "lesson": 2,
+          "room": "博学楼405"
+        },
+        {
+          "week": [9, 10, 11, 12, 13, 14, 15, 16],
+          "dayOfWeek": 5,
+          "lesson": 2,
+          "room": "博学楼405"
+        }
+      ]
+    },
+    {
+      "courseName": "形势与政策-6",
+      "teacher": "包乌云,关·博彦塔娜,宋艳,曹耕",
+      "classroom": [
+        {
+          "week": [5, 6, 7, 8],
+          "dayOfWeek": 3,
+          "lesson": 2,
+          "room": "博学楼301"
+        }
+      ]
+    },
+    {
+      "courseName": "大学生就业指导",
+      "teacher": "包乌云",
+      "classroom": [
+        {
+          "week": [1, 2, 3, 4, 5, 6, 7, 8],
+          "dayOfWeek": 5,
+          "lesson": 2,
+          "room": "博学楼405"
+        }
+      ]
+    },
+    {
+      "courseName": "现代仪器分析实验",
+      "teacher": "李金梅",
+      "classroom": [
+        {
+          "week": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+          "dayOfWeek": 2,
+          "lesson": 3,
+          "room": "西主仪器分析331"
+        },
+        {
+          "week": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+          "dayOfWeek": 2,
+          "lesson": 4,
+          "room": "西主仪器分析331"
+        }
+      ]
+    },
+    {
+      "courseName": "固体废物处理与处置",
+      "teacher": "王丽萍",
+      "classroom": [
+        {
+          "week": [1, 2, 3, 4, 5, 6, 7, 8],
+          "dayOfWeek": 5,
+          "lesson": 4,
+          "room": "博学楼207"
+        },
+        {
+          "week": [1, 2, 3, 4, 5, 6, 7, 8],
+          "dayOfWeek": 2,
+          "lesson": 5,
+          "room": "博学楼509"
+        },
+        {
+          "week": [9],
+          "dayOfWeek": 2,
+          "lesson": 5,
+          "room": "博学楼509"
+        }
+      ]
+    }
+  ]
+}
